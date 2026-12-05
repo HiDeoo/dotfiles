@@ -47,8 +47,6 @@ Dotfiles:
 - [Espanso](https://github.com/espanso/espanso)
 - [Git](https://git-scm.com/docs/git-config)
 - [Ghostty](https://ghostty.org/)
-- [Neovim](https://neovim.io/doc/user/starting.html#init.lua)
-- [Packer](https://github.com/wbthomason/packer.nvim)
 - [Prezto](https://github.com/sorin-ionescu/prezto)
 - [Wget](https://www.gnu.org/software/wget/manual/html_node/Wgetrc-Commands.html)
 - [Zsh](http://zsh.sourceforge.net/Intro/intro_3.html#SEC3)

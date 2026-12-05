@@ -72,11 +72,8 @@ alias dotfiles='wk && cd dotfiles'
 # Editors
 #
 
-# Alias common editors.
-alias vim='nvim'
+# Alias editors.
 alias c='code'
-alias n='nvim'
-alias v='nvim'
 
 # Compare two files using VS Code.
 alias cdiff='c -n -d'

@@ -19,7 +19,6 @@ apps=(
   htop
   hyperfine
   jq
-  neovim
   prettyping
   ripgrep
   starship

@@ -11,10 +11,6 @@
       description: Installing Prezto.
       stdout: true
       stderr: true
-    - command: sh src/configure/packer.nvim
-      description: Installing packer.nvim.
-      stdout: true
-      stderr: true
 
 - link:
     # ~
@@ -41,8 +37,6 @@
     # ~/.config
     ~/.config/ghostty/config:
       path: src/ghostty/config
-    ~/.config/nvim/init.lua:
-      path: src/nvim/init.lua
     ~/.config/starship.toml:
       path: src/zsh/starship.toml
     # ~/.ssh
@@ -71,7 +65,3 @@
     - [chmod +x /usr/local/bin/backup, Setting permissions for backup binary.]
     - [chmod +x /usr/local/bin/+x, Setting permissions for +x binary.]
     - [chmod +x /usr/local/bin/mit, Setting permissions for mit binary.]
-    - command: echo "To install Neovim plugins, use the ':PackerInstall' command."
-      description: Setting up Neovim plugins.
-      quiet: true
-      stdout: true
